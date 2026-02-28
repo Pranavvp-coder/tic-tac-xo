@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TIC TAC TOE</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    
+  <button class="theme-toggle" onclick="toggleTheme()">🌙 Toggle Theme</button>
+
+  <h1>Tic Tac Toe</h1>
+
+  <div class="mode-buttons">
+    <button onclick="setMode('pvp')">Two Players</button>
+    <button onclick="setMode('cpu')">Vs Computer</button>
+  </div>
+
+  <div id="status">Choose a mode</div>
+
+  <div class="board-wrapper">
+    <div class="win-line" id="winLine"></div>
+
+    <div class="board">
+      <div class="cell" data-index="0"></div>
+      <div class="cell" data-index="1"></div>
+      <div class="cell" data-index="2"></div>
+      <div class="cell" data-index="3"></div>
+      <div class="cell" data-index="4"></div>
+      <div class="cell" data-index="5"></div>
+      <div class="cell" data-index="6"></div>
+      <div class="cell" data-index="7"></div>
+      <div class="cell" data-index="8"></div>
+    </div>
+  </div>
+
+  <button class="reset" onclick="resetGame()">Reset Game</button>
+    
+    <script src="script.js"></script>
+  </body>
+</html>
